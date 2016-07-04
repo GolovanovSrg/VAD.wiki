@@ -35,3 +35,5 @@ c0 - мощность всего частотного диапазона
 
 [wiki](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum)
 
+[github alejes](https://github.com/alejes/VAD/wiki/MFCC)
+
