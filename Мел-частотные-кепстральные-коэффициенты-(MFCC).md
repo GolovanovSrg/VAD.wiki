@@ -2,6 +2,7 @@
 MFCC - представление лог мощности спектра в мел частотной области.
 
 ## Вычисление:
+0. Предварительная фильтрация.
 
 1. Take the Fourier transform of (a windowed excerpt of) a signal.
 
