@@ -1,5 +1,6 @@
 # Описание
 MFCC - представление лог мощности спектра в мел частотной области.
+Описывают огибающую спектра, которая характеризует модель речевого тракта.
 
 ## Вычисление:
 0. Предварительная фильтрация.
@@ -30,6 +31,8 @@ c0 - мощность всего частотного диапазона
 2. Уравнивают низкие и высокие аплитуды в лог спектре.
 
 # Источники
+[Статья (рекомендуется к прочтению)](http://practicalcryptography.com/miscellaneous/machine-learning/guide-mel-frequency-cepstral-coefficients-mfccs/)
+
 [habrahabr](https://habrahabr.ru/post/140828/)
 
 [Статья](http://recognize-speech.com/feature-extraction/mfcc)
