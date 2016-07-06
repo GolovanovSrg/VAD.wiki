@@ -1,3 +1,8 @@
+# Обработка звука, извлечение признаков
+1. [ LibXtract](http://jamiebullock.github.io/LibXtract/documentation/index.html)
+
+
+# Voice activity detection
 1. [speex](http://www.speex.org/)
 3. [MARF (обработка звука)](http://marf.sourceforge.net/)
 4. [aubio](http://aubio.org/)
