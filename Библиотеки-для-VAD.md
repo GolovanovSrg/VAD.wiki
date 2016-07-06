@@ -5,7 +5,12 @@
 # Voice activity detection
 ## 1. [speex](http://www.speex.org/)
 
-Предназначен для сжатия звука
+Предназначена для сжатия звука.
+
+Speech probability of presence for the entire frame is based on the average filterbank a priori SNR.
+Перешла на кодек opus, т.к. он лучше по всем параметрам.
+
+## 2. [Opus codec](https://github.com/gcp/opus/blob/master/silk/VAD.c)
 
 1. [Bavieca](http://www.bavieca.org/index.html)
 2. [bob.spear](https://pypi.python.org/pypi/bob.spear/1.1.2)
@@ -21,4 +26,3 @@
 12. [baidu voice recognition](https://github.com/shiweixingcn/vad)
 13. [Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise](https://github.com/mwv/vad)
 14. [Schnitt](https://github.com/kinokocchi/Schnitt)
-15. [Opus codec](https://github.com/gcp/opus/blob/master/silk/VAD.c)
