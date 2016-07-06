@@ -5,3 +5,5 @@
 5. [WebRTC VAD](https://github.com/wiseman/py-webrtcvad/tree/master/cbits/webrtc/common_audio)
 6. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
 7. [VoiceBox-Matlab (vadsohn)](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/doc/voicebox/vadsohn.html)
+8. [Shout](http://shout-toolkit.sourceforge.net/programmers_manual.html)
+9. [LIUM](http://lium3.univ-lemans.fr/diarization/doku.php/overview)
