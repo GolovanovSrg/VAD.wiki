@@ -3,7 +3,7 @@
 
 
 # Voice activity detection
-## [speex](http://www.speex.org/)
+## 1. [speex](http://www.speex.org/)
 
 Предназначен для сжатия звука
 
