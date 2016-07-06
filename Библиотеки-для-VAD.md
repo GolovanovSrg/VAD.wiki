@@ -10,5 +10,5 @@
 10. [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis)
 11. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
 12. [baidu voice recognition](https://github.com/shiweixingcn/vad)
-13. [https://github.com/mwv/vad](Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise)
+13. [Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise](https://github.com/mwv/vad)
 14. [Schnitt](https://github.com/kinokocchi/Schnitt)
