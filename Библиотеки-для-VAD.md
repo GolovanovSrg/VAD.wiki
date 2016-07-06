@@ -7,3 +7,6 @@
 7. [VoiceBox-Matlab (vadsohn)](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/doc/voicebox/vadsohn.html)
 8. [Shout](http://shout-toolkit.sourceforge.net/programmers_manual.html)
 9. [LIUM](http://lium3.univ-lemans.fr/diarization/doku.php/overview)
+10. [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis)
+11. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
+12. [baidu voice recognition](https://github.com/shiweixingcn/vad)
