@@ -21,3 +21,4 @@
 12. [baidu voice recognition](https://github.com/shiweixingcn/vad)
 13. [Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise](https://github.com/mwv/vad)
 14. [Schnitt](https://github.com/kinokocchi/Schnitt)
+15. [Opus codec](https://github.com/gcp/opus/blob/master/silk/VAD.c)
