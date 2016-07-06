@@ -3,7 +3,12 @@
 
 
 # Voice activity detection
-1. [speex](http://www.speex.org/)
+## [speex](http://www.speex.org/)
+
+Предназначен для сжатия звука
+
+1. [Bavieca](http://www.bavieca.org/index.html)
+2. [bob.spear](https://pypi.python.org/pypi/bob.spear/1.1.2)
 3. [MARF (обработка звука)](http://marf.sourceforge.net/)
 4. [aubio](http://aubio.org/)
 5. [WebRTC VAD](https://github.com/wiseman/py-webrtcvad/tree/master/cbits/webrtc/common_audio)
