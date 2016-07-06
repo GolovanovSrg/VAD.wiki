@@ -1,5 +1,4 @@
 1. [speex](http://www.speex.org/)
-2. [LibVAD | not free](http://libvad.com/)
 3. [MARF (обработка звука)](http://marf.sourceforge.net/)
 4. [aubio](http://aubio.org/)
 5. [WebRTC VAD](https://github.com/wiseman/py-webrtcvad/tree/master/cbits/webrtc/common_audio)
