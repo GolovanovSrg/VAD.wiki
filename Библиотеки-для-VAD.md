@@ -48,7 +48,8 @@ Speech probability of presence for the entire frame is based on the average filt
 ## 9. [Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise](https://github.com/mwv/vad)
 Реализация алгоритма из [статьи](http://www.isle.illinois.edu/sst/pubs/2007/lee07dspincars.pdf)
 
-1. [Bavieca](http://www.bavieca.org/index.html)
 
-6. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
-11. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
+## VAD есть, но не ясно где
+1. [Bavieca](http://www.bavieca.org/index.html)
+2. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
+3. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
