@@ -42,11 +42,15 @@ Speech probability of presence for the entire frame is based on the average filt
 ## 7. [VoiceBox-Matlab (vadsohn)](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/doc/voicebox/vadsohn.html)
 Алгоритм основан на статистическом подходе ([Статья](http://sci-hub.cc/10.1109/97.736233))
 
+## 8. [Shout](http://shout-toolkit.sourceforge.net/programmers_manual.html)
+Есть классификация на шум, речь и не речь. 
+
+Алгоритм основан на MFCC и их производных + ZCR + GMM ([Тезисы](http://shout-toolkit.sourceforge.net/img/thesis_Marijn_Huijbregts.pdf)).
+
 
 1. [Bavieca](http://www.bavieca.org/index.html)
 
 6. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
-8. [Shout](http://shout-toolkit.sourceforge.net/programmers_manual.html)
 9. [LIUM](http://lium3.univ-lemans.fr/diarization/doku.php/overview)
 10. [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis)
 11. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
