@@ -7,7 +7,7 @@
 
 Предназначена для сжатия звука.
 
-Speech probability of presence for the entire frame is based on the average filterbank a priori SNR.
+Speech probability of presence for the entire frame is based on the average filterbank a priori SNR. ([Статья](http://www.cmap.polytechnique.fr/~bacry/MVA/Cappe.pdf))
 Перешла на кодек opus, т.к. он лучше по всем параметрам.
 
 ## 2. [Opus codec](https://github.com/gcp/opus/blob/master/silk/VAD.c)
