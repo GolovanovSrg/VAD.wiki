@@ -34,16 +34,21 @@ Speech probability of presence for the entire frame is based on the average filt
 ## 5. [aubio](http://aubio.org/)
 Предназначена для работы с музыкой.
 
-Реализует много [методов](http://aubio.org/manpages/latest/aubioonset.1.html)
+Реализует много [методов](http://aubio.org/manpages/latest/aubioonset.1.html).
+
+## 6. [baidu voice recognition](https://github.com/shiweixingcn/vad)
+Алгоритм основан на энергии поддиапазонов и трешхолде (все как то хитро считается).
+
+## 7. [VoiceBox-Matlab (vadsohn)](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/doc/voicebox/vadsohn.html)
+Алгоритм основан на статистическом подходе ([Статья](http://sci-hub.cc/10.1109/97.736233))
+
 
 1. [Bavieca](http://www.bavieca.org/index.html)
 
 6. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
-7. [VoiceBox-Matlab (vadsohn)](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/doc/voicebox/vadsohn.html)
 8. [Shout](http://shout-toolkit.sourceforge.net/programmers_manual.html)
 9. [LIUM](http://lium3.univ-lemans.fr/diarization/doku.php/overview)
 10. [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis)
 11. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
-12. [baidu voice recognition](https://github.com/shiweixingcn/vad)
 13. [Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise](https://github.com/mwv/vad)
 14. [Schnitt](https://github.com/kinokocchi/Schnitt)
