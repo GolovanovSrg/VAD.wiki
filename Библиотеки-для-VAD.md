@@ -51,7 +51,4 @@ Speech probability of presence for the entire frame is based on the average filt
 1. [Bavieca](http://www.bavieca.org/index.html)
 
 6. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
-9. [LIUM](http://lium3.univ-lemans.fr/diarization/doku.php/overview)
 11. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
-
-14. [Schnitt](https://github.com/kinokocchi/Schnitt)
