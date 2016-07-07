@@ -19,8 +19,6 @@ Speech probability of presence for the entire frame is based on the average filt
 Для каждого фрейма вычисляются уровень активности голоса, [спектральный наклон](https://en.wikipedia.org/wiki/Spectral_slope) и SNR. Для этого каждый фрейм разбивается на диапазоны частот 0 - Fs/16, Fs/16 - Fs/8, Fs/8 - Fs/4, and Fs/4 - Fs/2, где Fs - частота дискретизации (8, 12, 16, 24 kHz).
 Диапазон 0 - Fs/16 фильтруется фильтром (передаточная функция H(z) = 1-z^(-1) - Moving Average) для уменьшения энергии на самых низких частотах. На каждом диапазоне вычисляем энергию. На основе этой энергии вычисляем остальные характеристики: SNR - среднее значение диапазонов, уровень активности голоса - основан на SNR и средней взвешенной сумме энергий диапазонов, спектральный наклон - средняя взвешенная сумма SNR диапазонов (положительные веса для низких диапазонов, отрицательные - для высоких). Считается автокорреляция и на её основании и основании посчитанных ранее значений происходит классификация (Как именно все это считается? Не ясно.). 
 
-
-
 ## 3. [WebRTC VAD | реализация от Google (вроде как)](https://github.com/wiseman/py-webrtcvad/tree/master/cbits/webrtc/common_audio)
 Алгоритм:
 
@@ -47,12 +45,13 @@ Speech probability of presence for the entire frame is based on the average filt
 
 Алгоритм основан на MFCC и их производных + ZCR + GMM ([Тезисы](http://shout-toolkit.sourceforge.net/img/thesis_Marijn_Huijbregts.pdf)).
 
+## 9. [Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise](https://github.com/mwv/vad)
+Реализация алгоритма из [статьи](http://www.isle.illinois.edu/sst/pubs/2007/lee07dspincars.pdf)
 
 1. [Bavieca](http://www.bavieca.org/index.html)
 
 6. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
 9. [LIUM](http://lium3.univ-lemans.fr/diarization/doku.php/overview)
-10. [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis)
 11. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
-13. [Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise](https://github.com/mwv/vad)
+
 14. [Schnitt](https://github.com/kinokocchi/Schnitt)
