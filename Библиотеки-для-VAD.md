@@ -22,7 +22,7 @@ Speech probability of presence for the entire frame is based on the average filt
 ## 3. [WebRTC VAD | реализация от Google (вроде как)](https://github.com/wiseman/py-webrtcvad/tree/master/cbits/webrtc/common_audio)
 Алгоритм:
 
-Используются фреймы 10 или 20 или 30 мс. Каждый фрейм разбивается на диапазоны: 80 Hz - 250 Hz, 250 Hz - 500 Hz, 500 Hz - 1000 Hz, 1000 Hz - 2000 Hz, 2000 Hz - 3000 Hz, 3000 Hz - 4000 Hz. Для каждого диапазона считается энергия и общая энергия фрейма в дБ. Если общая энергия не мала, то для каждого диапазона применяется Gaussian mixture models (в предположении, что есть два класса - шум и голос) и находится значение log_likelihood_ratio того, что данный диапазон голос. Все log_likelihood_ratio складываются с весами (значение весов обновляются после каждой итерации) и принимается решение по трешхолду.
+Используются фреймы 10 или 20 или 30 мс. Каждый фрейм разбивается на диапазоны: 80 Hz - 250 Hz, 250 Hz - 500 Hz, 500 Hz - 1000 Hz, 1000 Hz - 2000 Hz, 2000 Hz - 3000 Hz, 3000 Hz - 4000 Hz. Для каждого диапазона считается энергия и общая энергия фрейма в дБ. Если общая энергия не мала, то для каждого диапазона применяется Gaussian mixture models (в предположении, что есть два класса - шум и голос) и находится значение log_likelihood_ratio того, что данный диапазон - голос. Все log_likelihood_ratio складываются с весами (значение весов обновляются после каждой итерации) и принимается решение по трешхолду.
 
 ## 4. [bob.spear](https://pypi.python.org/pypi/bob.spear/1.1.2)
 Используется энергия по трешхолду или  4 Hz modulation energy.
@@ -48,8 +48,8 @@ Speech probability of presence for the entire frame is based on the average filt
 ## 9. [Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise](https://github.com/mwv/vad)
 Реализация алгоритма из [статьи](http://www.isle.illinois.edu/sst/pubs/2007/lee07dspincars.pdf)
 
+## 10. [Bavieca](http://www.bavieca.org/tools.html#)
 
 ## VAD есть, но не ясно где
-1. [Bavieca](http://www.bavieca.org/index.html)
-2. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
-3. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
+1. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
+2. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
