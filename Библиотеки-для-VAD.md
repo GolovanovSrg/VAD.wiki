@@ -26,11 +26,18 @@ Speech probability of presence for the entire frame is based on the average filt
 
 Используются фреймы 10 или 20 или 30 мс. Каждый фрейм разбивается на диапазоны: 80 Hz - 250 Hz, 250 Hz - 500 Hz, 500 Hz - 1000 Hz, 1000 Hz - 2000 Hz, 2000 Hz - 3000 Hz, 3000 Hz - 4000 Hz. Для каждого диапазона считается энергия и общая энергия фрейма в дБ. Если общая энергия не мала, то для каждого диапазона применяется Gaussian mixture models (в предположении, что есть два класса - шум и голос) и находится значение log_likelihood_ratio того, что данный диапазон голос. Все log_likelihood_ratio складываются с весами (значение весов обновляются после каждой итерации) и принимается решение по трешхолду.
 
+## 4. [bob.spear](https://pypi.python.org/pypi/bob.spear/1.1.2)
+Используется энергия по трешхолду или  4 Hz modulation energy.
+
+![](https://s32.postimg.org/fijmzqqx1/image.png)
+
+## 5. [aubio](http://aubio.org/)
+Предназначена для работы с музыкой.
+
+Реализует много [методов](http://aubio.org/manpages/latest/aubioonset.1.html)
 
 1. [Bavieca](http://www.bavieca.org/index.html)
-2. [bob.spear](https://pypi.python.org/pypi/bob.spear/1.1.2)
-3. [MARF (обработка звука)](http://marf.sourceforge.net/)
-4. [aubio](http://aubio.org/)
+
 6. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
 7. [VoiceBox-Matlab (vadsohn)](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/doc/voicebox/vadsohn.html)
 8. [Shout](http://shout-toolkit.sourceforge.net/programmers_manual.html)
