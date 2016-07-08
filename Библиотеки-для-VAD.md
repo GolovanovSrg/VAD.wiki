@@ -54,7 +54,9 @@ Speech probability of presence for the entire frame is based on the average filt
 ## 10. [Bavieca](http://www.bavieca.org/tools.html#)
 
 ## 11. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
+Bent Schmidt Nielsen's algorithm. Each time audio comes in, the average signal level and the background noise level are updated, using the signal level of the current audio. If the average signal level is greater than the background noise level by a certain threshold value (configurable), then the current audio is marked as speech. Otherwise, it is marked as non-speech. 
 
+Пишут, что этот алгоритм очень прост и webrtc vad лучше.
 
 ## VAD есть, но не ясно где
 1. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
