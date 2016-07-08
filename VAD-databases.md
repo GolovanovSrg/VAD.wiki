@@ -18,3 +18,7 @@
 
 # 6. [IEEE AASP Challenge](http://c4dm.eecs.qmul.ac.uk/sceneseventschallenge/description.html)
 Различные шумы.
+
+
+
+# [ Записи радиопереговоров - авиация](http://www.radioscanner.ru/files/aviarecords/)
