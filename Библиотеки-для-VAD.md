@@ -21,7 +21,7 @@ Speech probability of presence for the entire frame is based on the average filt
 
 ## 3. [WebRTC VAD | реализация от Google (вроде как)](https://github.com/wiseman/py-webrtcvad/tree/master/cbits/webrtc/common_audio)
 
-[Репозеторий google](https://chromium.googlesource.com/external/webrtc/+/master/webrtc/modules/audio_processing/vad/)
+[Репозеторий google | новая версия vad](https://chromium.googlesource.com/external/webrtc/+/master/webrtc/modules/audio_processing/vad/)
 
 Алгоритм:
 
