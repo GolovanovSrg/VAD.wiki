@@ -9,3 +9,6 @@ Wav аудио, только речь, искусственно наложен �
 # 3. [VoxForge](http://voxforge.org/home/Downloads)
 
 Wav аудио, только речь, мало шума.
+
+# 4. [7 Noise Data-base](http://www.steeneken.nl/7-noise-data-base/)
+Wav аудио, только шум.
