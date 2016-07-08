@@ -20,6 +20,9 @@ Speech probability of presence for the entire frame is based on the average filt
 Диапазон 0 - Fs/16 фильтруется фильтром (передаточная функция H(z) = 1-z^(-1) - Moving Average) для уменьшения энергии на самых низких частотах. На каждом диапазоне вычисляем энергию. На основе этой энергии вычисляем остальные характеристики: SNR - среднее значение диапазонов, уровень активности голоса - основан на SNR и средней взвешенной сумме энергий диапазонов, спектральный наклон - средняя взвешенная сумма SNR диапазонов (положительные веса для низких диапазонов, отрицательные - для высоких). Считается автокорреляция и на её основании и основании посчитанных ранее значений происходит классификация (Как именно все это считается? Не ясно.). 
 
 ## 3. [WebRTC VAD | реализация от Google (вроде как)](https://github.com/wiseman/py-webrtcvad/tree/master/cbits/webrtc/common_audio)
+
+[Репозеторий google](https://chromium.googlesource.com/external/webrtc/+/master/webrtc/modules/audio_processing/vad/)
+
 Алгоритм:
 
 Используются фреймы 10 или 20 или 30 мс. Каждый фрейм разбивается на диапазоны: 80 Hz - 250 Hz, 250 Hz - 500 Hz, 500 Hz - 1000 Hz, 1000 Hz - 2000 Hz, 2000 Hz - 3000 Hz, 3000 Hz - 4000 Hz. Для каждого диапазона считается энергия и общая энергия фрейма в дБ. Если общая энергия не мала, то для каждого диапазона применяется Gaussian mixture models (в предположении, что есть два класса - шум и голос) и находится значение log_likelihood_ratio того, что данный диапазон - голос. Все log_likelihood_ratio складываются с весами (значение весов обновляются после каждой итерации) и принимается решение по трешхолду.
@@ -50,6 +53,8 @@ Speech probability of presence for the entire frame is based on the average filt
 
 ## 10. [Bavieca](http://www.bavieca.org/tools.html#)
 
+## 11. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
+
+
 ## VAD есть, но не ясно где
 1. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
-2. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
