@@ -9,6 +9,8 @@
 
 Speech probability of presence for the entire frame is based on the average filterbank a priori SNR. 
 
+[Алгоритм работы](http://prog3.com/sbdm/blog/u012931018/article/details/16927583)
+
 ([Статья](http://www.cmap.polytechnique.fr/~bacry/MVA/Cappe.pdf))
 
 Перешла на кодек opus, т.к. он лучше по всем параметрам.
