@@ -12,3 +12,6 @@ Wav аудио, только речь, мало шума.
 
 # 4. [7 Noise Data-base](http://www.steeneken.nl/7-noise-data-base/)
 Wav аудио, только шум.
+
+# 5. [URBANSOUND DATASET](https://serv.cusp.nyu.edu/projects/urbansounddataset/urbansound.html)
+Wav аудио, городской шум.
