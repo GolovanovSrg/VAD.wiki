@@ -1,17 +1,20 @@
 # 1. [Audiovisual Database for Simultaneous Speakers Voice Activity Detection and Sound Source Localization](http://www.inf.ufrgs.br/~crjung/MVAD-data/mvadsimult.htm)
 
-Wav аудио, разметка в виде xml файла, мало шума.
+Разметка в виде xml файла, мало шума.
 
 # 2. [NOIZEUS](http://ecs.utdallas.edu/loizou/speech/noizeus/)
 
-Wav аудио, только речь, наложен различный шум.
+Только речь, наложен различный шум.
 
 # 3. [VoxForge](http://voxforge.org/home/Downloads)
 
-Wav аудио, только речь, мало шума.
+Только речь, мало шума.
 
 # 4. [7 Noise Data-base](http://www.steeneken.nl/7-noise-data-base/)
-Wav аудио, только шум.
+Только шум.
 
 # 5. [URBANSOUND DATASET](https://serv.cusp.nyu.edu/projects/urbansounddataset/urbansound.html)
-Wav аудио, городской шум.
+Городской шум.
+
+# 6. [IEEE AASP Challenge](http://c4dm.eecs.qmul.ac.uk/sceneseventschallenge/description.html)
+Различные шумы.
