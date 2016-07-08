@@ -4,7 +4,7 @@ Wav аудио, разметка в виде xml файла, мало шума.
 
 # 2. [NOIZEUS](http://ecs.utdallas.edu/loizou/speech/noizeus/)
 
-Wav аудио, только речь, искусственно наложен различный шум.
+Wav аудио, только речь, наложен различный шум.
 
 # 3. [VoxForge](http://voxforge.org/home/Downloads)
 
