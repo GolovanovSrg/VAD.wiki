@@ -21,6 +21,10 @@ Speech probability of presence for the entire frame is based on the average filt
 
 ## 3. [WebRTC VAD | реализация от Google (вроде как)](https://github.com/wiseman/py-webrtcvad/tree/master/cbits/webrtc/common_audio)
 
+### Тест
+Слишком зашумленную тихую речь удаляет, если установить самый жесткий режим обработки. При более легком режиме - пропускает шумы. Пропускает смех, шум вперемешку с звуком двигателя, более-менее зашумленную речь опознает.
+
+
 [Репозеторий google | новая версия vad](https://chromium.googlesource.com/external/webrtc/+/master/webrtc/modules/audio_processing/vad/)
 
 Алгоритм:
