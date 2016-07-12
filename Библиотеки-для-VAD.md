@@ -58,7 +58,7 @@ Speech probability of presence for the entire frame is based on the average filt
 Реализация алгоритма из [статьи](http://www.isle.illinois.edu/sst/pubs/2007/lee07dspincars.pdf)
 
 ### Тест
-Пропускает шумы (в том числе и часть чистого молчания). Если установить мощность чуть больше, то удаляет некоторые буквы.
+Пропускает шумы (в том числе и часть чистого молчания). Нужно подбирать трешхолд. Если установить трешхолд чуть больше, то удаляет некоторые буквы.
 
 ## 10. [Bavieca](http://www.bavieca.org/tools.html#)
 
