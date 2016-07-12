@@ -35,6 +35,9 @@ Speech probability of presence for the entire frame is based on the average filt
 
 ![](https://s32.postimg.org/fijmzqqx1/image.png)
 
+### Тест
+Удаляет некоторую речь (в том числе и не сильно зашумленную), требуется подбор параметров трешхолда.
+
 ## 5. [aubio](http://aubio.org/)
 Предназначена для работы с музыкой.
 
