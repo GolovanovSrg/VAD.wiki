@@ -57,6 +57,9 @@ Speech probability of presence for the entire frame is based on the average filt
 ## 9. [Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise](https://github.com/mwv/vad)
 Реализация алгоритма из [статьи](http://www.isle.illinois.edu/sst/pubs/2007/lee07dspincars.pdf)
 
+### Тест
+Пропускает шумы (в том числе и часть чистого молчания). Если установить мощность чуть больше, то удаляет некоторые буквы.
+
 ## 10. [Bavieca](http://www.bavieca.org/tools.html#)
 
 ## 11. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
