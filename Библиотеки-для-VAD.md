@@ -66,6 +66,9 @@ Speech probability of presence for the entire frame is based on the average filt
 
 Алгоритм основан на MFCC и их производных + ZCR + GMM ([Тезисы](http://shout-toolkit.sourceforge.net/img/thesis_Marijn_Huijbregts.pdf)).
 
+### Тест
+Требуется тренеровка модели.
+
 ## 9. [Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise](https://github.com/mwv/vad)
 Реализация алгоритма из [статьи](http://www.isle.illinois.edu/sst/pubs/2007/lee07dspincars.pdf)
 
