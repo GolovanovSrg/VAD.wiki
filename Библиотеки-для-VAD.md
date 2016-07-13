@@ -42,7 +42,8 @@ Speech probability of presence for the entire frame is based on the average filt
 Удаляет некоторую речь (в том числе и не сильно зашумленную), требуется подбор параметров трешхолда.
 
 ## 5. [aubio](http://aubio.org/)
-Предназначена для работы с музыкой.
+Предназначена для работы с музыкой. 
+Алгоритм основан на простой энергии. 
 [Cсылка](http://aubio.org/manpages/latest/aubioquiet.1.html).
 
 ### Тест
