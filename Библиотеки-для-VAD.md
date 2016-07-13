@@ -13,6 +13,9 @@ Speech probability of presence for the entire frame is based on the average filt
 
 Перешла на кодек opus, т.к. он лучше по всем параметрам.
 
+### Тест
+-----
+
 ## 2. [Opus codec](https://github.com/gcp/opus/blob/master/silk/VAD.c)
 Алгоритм:
 
@@ -43,6 +46,9 @@ Speech probability of presence for the entire frame is based on the average filt
 
 Реализует много [методов](http://aubio.org/manpages/latest/aubioonset.1.html).
 
+### Тест
+-----
+
 ## 6. [baidu voice recognition](https://github.com/shiweixingcn/vad)
 Алгоритм основан на энергии поддиапазонов и трешхолде (все как то хитро считается).
 
@@ -51,6 +57,9 @@ Speech probability of presence for the entire frame is based on the average filt
 
 ## 7. [VoiceBox-Matlab (vadsohn)](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/doc/voicebox/vadsohn.html)
 Алгоритм основан на статистическом подходе ([Статья](http://sci-hub.cc/10.1109/97.736233))
+
+### Тест
+-----
 
 ## 8. [Shout](http://shout-toolkit.sourceforge.net/programmers_manual.html)
 Есть классификация на шум, речь и не речь. 
@@ -69,6 +78,9 @@ Speech probability of presence for the entire frame is based on the average filt
 Bent Schmidt Nielsen's algorithm. Each time audio comes in, the average signal level and the background noise level are updated, using the signal level of the current audio. If the average signal level is greater than the background noise level by a certain threshold value (configurable), then the current audio is marked as speech. Otherwise, it is marked as non-speech. 
 
 Пишут, что этот алгоритм очень прост и webrtc vad лучше.
+
+### Тест
+-----
 
 ## VAD есть, но не ясно где
 1. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
