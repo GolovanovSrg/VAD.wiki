@@ -46,6 +46,9 @@ Speech probability of presence for the entire frame is based on the average filt
 ## 6. [baidu voice recognition](https://github.com/shiweixingcn/vad)
 Алгоритм основан на энергии поддиапазонов и трешхолде (все как то хитро считается).
 
+###Тест
+Аналогично webrtcvad.
+
 ## 7. [VoiceBox-Matlab (vadsohn)](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/doc/voicebox/vadsohn.html)
 Алгоритм основан на статистическом подходе ([Статья](http://sci-hub.cc/10.1109/97.736233))
 
