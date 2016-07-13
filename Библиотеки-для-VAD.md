@@ -43,8 +43,7 @@ Speech probability of presence for the entire frame is based on the average filt
 
 ## 5. [aubio](http://aubio.org/)
 Предназначена для работы с музыкой.
-
-Реализует много [методов](http://aubio.org/manpages/latest/aubioonset.1.html).
+[Cсылка](http://aubio.org/manpages/latest/aubioquiet.1.html).
 
 ### Тест
 /////
