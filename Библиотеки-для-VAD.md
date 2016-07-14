@@ -14,13 +14,16 @@ Speech probability of presence for the entire frame is based on the average filt
 Перешла на кодек opus, т.к. он лучше по всем параметрам.
 
 ### Тест
-/////
+Не тестировалась.
 
 ## 2. [Opus codec](https://github.com/gcp/opus/blob/master/silk/VAD.c)
 Алгоритм:
 
 Для каждого фрейма вычисляются уровень активности голоса, [спектральный наклон](https://en.wikipedia.org/wiki/Spectral_slope) и SNR. Для этого каждый фрейм разбивается на диапазоны частот 0 - Fs/16, Fs/16 - Fs/8, Fs/8 - Fs/4, and Fs/4 - Fs/2, где Fs - частота дискретизации (8, 12, 16, 24 kHz).
 Диапазон 0 - Fs/16 фильтруется фильтром (передаточная функция H(z) = 1-z^(-1) - Moving Average) для уменьшения энергии на самых низких частотах. На каждом диапазоне вычисляем энергию. На основе этой энергии вычисляем остальные характеристики: SNR - среднее значение диапазонов, уровень активности голоса - основан на SNR и средней взвешенной сумме энергий диапазонов, спектральный наклон - средняя взвешенная сумма SNR диапазонов (положительные веса для низких диапазонов, отрицательные - для высоких). Считается автокорреляция и на её основании и основании посчитанных ранее значений происходит классификация (Как именно все это считается? Не ясно.). 
+
+### Тест
+Не ясно как вытянуть файлы отвечающие за vad.
 
 ## 3. [WebRTC VAD | реализация от Google (вроде как)](https://github.com/wiseman/py-webrtcvad/tree/master/cbits/webrtc/common_audio)
 
@@ -47,7 +50,7 @@ Speech probability of presence for the entire frame is based on the average filt
 [Cсылка](http://aubio.org/manpages/latest/aubioquiet.1.html).
 
 ### Тест
-/////
+Не тестировалась.
 
 ## 6. [baidu voice recognition](https://github.com/shiweixingcn/vad)
 Алгоритм основан на энергии поддиапазонов и трешхолде (все как то хитро считается).
@@ -67,7 +70,7 @@ Speech probability of presence for the entire frame is based on the average filt
 Алгоритм основан на MFCC и их производных + ZCR + GMM ([Тезисы](http://shout-toolkit.sourceforge.net/img/thesis_Marijn_Huijbregts.pdf)).
 
 ### Тест
-Требуется тренеровка модели.
+Не тестировалась. Требуется тренеровка модели.
 
 ## 9. [Minimum Mean-squared Error A Posteriori Estimation of High Variance Vehicular Noise](https://github.com/mwv/vad)
 Реализация алгоритма из [статьи](http://www.isle.illinois.edu/sst/pubs/2007/lee07dspincars.pdf)
@@ -77,13 +80,16 @@ Speech probability of presence for the entire frame is based on the average filt
 
 ## 10. [Bavieca](http://www.bavieca.org/tools.html#)
 
+### Тест
+Не тестировалась. Требуется акустическая модель.
+
 ## 11. [CMU Sphinx](http://cmusphinx.sourceforge.net/)
 Bent Schmidt Nielsen's algorithm. Each time audio comes in, the average signal level and the background noise level are updated, using the signal level of the current audio. If the average signal level is greater than the background noise level by a certain threshold value (configurable), then the current audio is marked as speech. Otherwise, it is marked as non-speech. 
 
 Пишут, что этот алгоритм очень прост и webrtc vad лучше.
 
 ### Тест
-/////
+Не тестировалась.
 
 ## VAD есть, но не ясно где
 1. [FreeSWITCH](http://wiki.freeswitch.org/wiki/VAD_and_CNG)
