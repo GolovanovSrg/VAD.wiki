@@ -59,7 +59,7 @@ Speech probability of presence for the entire frame is based on the average filt
 Алгоритм основан на статистическом подходе ([Статья](http://sci-hub.cc/10.1109/97.736233))
 
 ### Тест
-/////
+Необходимо подбирать много параметров. Пропускает некоторое чистое молчание. Удаляет звук двигателя, а также часть звуков слов.   
 
 ## 8. [Shout](http://shout-toolkit.sourceforge.net/programmers_manual.html)
 Есть классификация на шум, речь и не речь. 
